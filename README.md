@@ -47,3 +47,5 @@ sbox-aio.bat
 - If nothing changed, it will skip rebuilding
 - Editor launches automatically when ready
 
+## Like what I do?
+I love what I do and want to keep sharing it with the world. You can directly support me and my projects here: https://ko-fi.com/kawaiibunga
